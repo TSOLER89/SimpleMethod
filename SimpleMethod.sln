@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SimpleMethod", "SimpleMethod\SimpleMethod.csproj", "{B3BD705D-A07A-4847-B82D-A996BCF6310B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B3BD705D-A07A-4847-B82D-A996BCF6310B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B3BD705D-A07A-4847-B82D-A996BCF6310B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B3BD705D-A07A-4847-B82D-A996BCF6310B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B3BD705D-A07A-4847-B82D-A996BCF6310B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {EA3BEB1D-1DBE-4CF3-806B-785639AE13D1}
+	EndGlobalSection
+EndGlobal
